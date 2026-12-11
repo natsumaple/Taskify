@@ -237,25 +237,31 @@
         /* ── FAB ADD BUTTON ─────────────────────── */
         .fab-add {
             position: absolute;
-            bottom: 24px; left: 24px; right: 24px;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: auto;
+            white-space: nowrap;
             background: white;
             border: none;
-            border-radius: 18px;
-            height: 56px;
+            border-radius: 999px;
+            height: 52px;
+            padding: 0 22px 0 12px;
+            gap: 12px;
             font-size: 14px;
             font-weight: 700;
             font-family: 'Poppins', sans-serif;
             color: #1e293b;
             cursor: pointer;
-            box-shadow: 0 8px 32px rgba(59,130,246,0.15);
-            display: flex;
+            box-shadow: 0 8px 32px rgba(59,130,246,0.18);
+            display: inline-flex;
             align-items: center;
             justify-content: center;
             transition: all 0.2s;
             z-index: 20;
         }
-        .fab-add:active { transform: scale(0.97); }
-        .fab-add:hover { box-shadow: 0 12px 40px rgba(59,130,246,0.22); }
+        .fab-add:active { transform: translateX(-50%) scale(0.97); }
+        .fab-add:hover { box-shadow: 0 12px 40px rgba(59,130,246,0.25); }
 
         .fab-icon {
             width: 32px; height: 32px;
@@ -587,9 +593,9 @@
 
             <!-- FAB -->
             <button onclick="bukaFormTambah()" class="fab-add ripple-host">
-                <div class="fab-icon" style="position:absolute; left:16px; top:50%; transform:translateY(-50%);">+</div>
+                <div class="fab-icon">+</div>
                 <span>Tambah <span id="btn-tambah-label">Tugas</span></span>
-                <i class="fas fa-chevron-right text-[11px] text-gray-300" style="position:absolute; right:20px; top:50%; transform:translateY(-50%);"></i>
+                <i class="fas fa-chevron-right text-[11px] text-gray-300"></i>
             </button>
         </div>
 
